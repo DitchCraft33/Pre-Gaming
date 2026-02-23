@@ -1,0 +1,42 @@
+## Communications Planning
+
+Communications planning ensures that all elements can exchange necessary information throughout the operation. 
+The plan specifies what equipment is required, what frequencies are used, how to establish contact, and what to do when primary communications fail. 
+Communications plans must account for electronic warfare and have layered backup options.
+
+# The PACE Plan
+
+PACE stands for Primary, Alternate, Contingency, and Emergency. 
+Each tier is a complete comms capability that works when the one above it fails. 
+A good PACE plan uses different technologies at each tier. 
+If one failure mode kills your Primary, it should not touch your Alternate.
+
+Tier	     Example	           When to Use
+
+Primary	     DMR Radio	           Normal operations
+Alternate    VHF FM Radio          When DMR unavailable
+Contingency  Cell Phone	           When radio links fail
+Emergency    Messenger / Signal	   When all else fails
+
+# Frequency Allocation
+
+Assign specific frequencies for specific purposes and publish them in a communications schedule. 
+Include primary and alternate frequencies for each net. 
+Specify when frequency changes occur and how they are signaled. 
+Document encryption keys or authentication codes required for each net.
+
+# Signal Operating Instructions
+
+Signal operating instructions, or SOI, provide the detailed reference that operators need to communicate correctly. 
+Include callsigns for each element, frequencies organized by time and purpose, authentication procedures, brevity codes, and emergency procedures. 
+Distribute the SOI to all participants before the operation and verify they understand it.
+
+# Checklist ...
+
+[ ] Callsign roster for all elements
+[ ] Frequency allocation with primary and alternate
+[ ] Authentication procedures and tables
+[ ] Brevity codes and prowords
+[ ] Check-in schedule and format
+[ ] Emergency and distress procedures
+[ ] PACE plan for each element

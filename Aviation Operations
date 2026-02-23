@@ -1,0 +1,46 @@
+## Aviation Operations
+
+UAS operations require planning that accounts for airspace, weather, communications, and contingencies that differ from ground operations. 
+The preflight planning process establishes conditions under which the operation proceeds and conditions that require mission abort.
+
+# Airspace Coordination
+
+Understanding aviation weather products and airspace restrictions prevents operations that endanger other aircraft or violate regulations. 
+METAR reports provide current weather observations at airports. 
+NOTAMs announce temporary changes to airspace and hazards. 
+ADS-B displays show traffic that may conflict with your operation.
+
+Code             Meaning	              Example
+
+METAR Element	 Reading Format 	      KCSG 311953Z 29019G28KT 10SM BKN040
+Station ID	     Airport identifier	      KCSG = Columbus, GA
+Date/Time	     Day + Zulu time	      311953Z = 31st day, 1953 Zulu
+Wind	         Direction/Speed/Gusts	  29019G28KT = 290 degrees at 19 gusting 28
+Visibility	     Statute miles	          10SM = 10 statute miles
+Clouds	         Coverage at height	      BKN040 = Broken at 4000 ft AGL
+
+# Go // No-Go Criteria
+
+Establish specific criteria before the operation that determine whether conditions permit the mission to proceed. 
+These criteria should be objective and measurable to prevent rationalization when conditions are marginal. 
+When any criterion is not met, the mission does not proceed.
+
+# Checklist ...
+
+[ ] Wind speed below platform operating limits
+[ ] Visibility sufficient for visual line of sight
+[ ] No precipitation that affects platform performance
+[ ] RF link margin exceeds minimum threshold
+[ ] No conflicting NOTAMs or TFRs in effect
+[ ] No conflicting traffic that cannot be deconflicted
+[ ] Battery charge and condition verified
+[ ] All required personnel present and briefed
+
+[ Decision Point ]
+
+The go/no-go decision occurs at a designated time before planned launch. 
+At this point, all criteria are evaluated against current conditions. 
+If all criteria are met, the operation proceeds. 
+If any criterion fails, the operation is delayed or cancelled. 
+
+There is no partial go.
